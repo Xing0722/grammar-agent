@@ -1,0 +1,6 @@
+{"id": "g01", "query": "mit 后面要接什么格?", "gold": ["demo-2"], "key_points": [["与格", "Dativ"], ["aus", "bei", "nach", "seit", "von", "zu"]]}
+{"id": "g02", "query": "Wo 和 Wohin 分别用哪个格?", "gold": ["demo-3"], "key_points": [["Wo", "在哪里"], ["与格"], ["Wohin", "去哪里"], ["宾格"]]}
+{"id": "g03", "query": "可分动词的前缀放在句子哪里?", "gold": ["demo-4"], "key_points": [["句子末尾", "句末", "最后"]]}
+{"id": "g04", "query": "现在完成时什么时候用 sein?", "gold": ["demo-5"], "key_points": [["移动", "位置", "状态变化"], ["sein"]]}
+{"id": "g05", "query": "weil 引导的句子里动词放在哪里?", "gold": ["demo-6"], "key_points": [["句末", "末尾", "最后"], ["变位动词", "动词"]]}
+{"id": "g06", "query": "阳性名词的宾格冠词是什么?", "gold": ["demo-1"], "key_points": [["den"]]}

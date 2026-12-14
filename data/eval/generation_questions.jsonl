@@ -1,0 +1,20 @@
+{"id": "g01", "query": "德语名词的阴阳中性有没有什么常见词尾规律?复数一般怎么变?", "gold": ["1.1"], "key_points": [["-ung", "-heit", "-keit"], ["-chen", "-lein"], ["Frauen", "Studenten", "Kinder", "Tage", "Autos"]], "author": "ai-draft"}
+{"id": "g02", "query": "mein、sein、ihr 到底是根据谁来选,后面的词尾又根据什么变?", "gold": ["1.4"], "key_points": [["拥有者", "所有者", "物主", "谁拥有"], ["后面的名词", "名词的性", "后面名词"]], "author": "ai-draft"}
+{"id": "g03", "query": "德语里表示“谁的”除了 von 加三格,还能怎么说?", "gold": ["1.6"], "key_points": [["属格", "Genitiv", "二格"], ["wessen"]], "author": "ai-draft"}
+{"id": "g04", "query": "ein guter Wein、der gute Wein 和 guter Wein,形容词词尾为什么不一样?", "gold": ["2.1"], "key_points": [["没有冠词", "无冠词", "不带冠词"], ["弱变化", "混合变化", "强变化"], ["显示"]], "author": "ai-draft"}
+{"id": "g05", "query": "比较级和最高级怎么构成?比较两个人时 als 和 wie 怎么选?", "gold": ["2.3"], "key_points": [["am schnellsten", "am ältesten", "am besten", "am liebsten", "am größten"], ["so groß wie", "so … wie", "so...wie", "so ... wie"], ["变音", "Umlaut"]], "author": "ai-draft"}
+{"id": "g06", "query": "trotz 接二格还是三格", "gold": ["3.3"], "key_points": [["正式", "书面"], ["地域", "口语", "方言"]], "author": "ai-draft"}
+{"id": "g07", "query": "im、am、zum 这些缩写分别是怎么来的?什么时候不应该缩合?", "gold": ["3.4"], "key_points": [["in + dem", "in dem"], ["强调"], ["关系从句", "特定"]], "author": "ai-draft"}
+{"id": "g08", "query": "去德国、在德国、从德国来,为什么分别是 nach Deutschland、in Deutschland、aus Deutschland?", "gold": ["3.5"], "key_points": [["不带冠词", "没有冠词", "不加冠词"], ["die Schweiz", "带冠词"]], "author": "ai-draft"}
+{"id": "g09", "query": "几点钟怎么说,halb 是半点之前还是之后", "gold": ["3.6"], "key_points": [["7:30", "7 点半", "7点半", "七点半"], ["8:30", "八点半", "8 点半"]], "author": "ai-draft"}
+{"id": "g10", "query": "trennen 这种词变位的时候 e 要不要加", "gold": ["4.1"], "key_points": [["er trennt", "trennt"], ["arbeitest", "arbeitet", "-t、-d", "t、d", "t 或 d", "t/d"]], "author": "ai-draft"}
+{"id": "g11", "query": "müssen nicht 和 dürfen nicht 都是否定,为什么一个是不必、一个是不允许?", "gold": ["4.3"], "key_points": [["must not", "英语"], ["brauchen"]], "author": "ai-draft"}
+{"id": "g12", "query": "hatte gemacht 是什么时态", "gold": ["5.4"], "key_points": [["过去完成时", "Plusquamperfekt"], ["过去的过去", "更早", "之前"]], "author": "ai-draft"}
+{"id": "g13", "query": "Futur I 和 Futur II 分别表达什么?Futur II 是不是只表示将来完成?", "gold": ["5.5"], "key_points": [["计划", "预测", "推测", "决定"], ["之前已经完成", "时间点之前"]], "author": "ai-draft"}
+{"id": "g14", "query": "虽然...但是 用 obwohl 还是 trotzdem", "gold": ["7.4"], "key_points": [["句末", "最后"], ["连接副词", "副词", "dennoch"]], "author": "ai-draft"}
+{"id": "g15", "query": "dessen 是什么意思,怎么用", "gold": ["7.5"], "key_points": [["属格", "Genitiv", "二格"], ["阳性", "中性"], ["deren"]], "author": "ai-draft"}
+{"id": "g16", "query": "um ... zu 是什么意思", "gold": ["7.6"], "key_points": [["为了"], ["主语相同", "主语一致", "相同的主语"], ["damit"]], "author": "ai-draft"}
+{"id": "g17", "query": "第二虚拟式:würde 结构和 wäre、hätte、könnte 这些形式怎么选?", "gold": ["8.3"], "key_points": [["更简洁", "更自然", "简洁自然"], ["不算语法错误", "不算错", "也可以", "也正确", "并非错误"]], "author": "ai-draft"}
+{"id": "g18", "query": "er muss krank sein 和 er muss arbeiten 意思一样吗", "gold": ["9.1"], "key_points": [["推断", "推测", "一定是", "肯定"], ["义务", "必须", "要求"]], "author": "ai-draft"}
+{"id": "g19", "query": "seit drei Jahren 和 vor drei Jahren 有什么区别?如果是计划住三年该用哪个?", "gold": ["3.6"], "key_points": [["持续", "一直"], ["往回数", "三年前", "之前"], ["für"]], "author": "ai-draft"}
+{"id": "g20", "query": "für 后面是几格", "gold": ["3.1"], "key_points": [["宾格", "四格", "Akkusativ"]], "author": "ai-draft"}
