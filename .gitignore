@@ -1,0 +1,14 @@
+# textbook text and everything derived from it (copyrighted)
+data/sections.jsonl
+data/index/
+data/raw/
+# secrets and local output
+.env
+results/runs.sqlite
+docs/学习笔记.md
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
