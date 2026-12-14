@@ -35,7 +35,9 @@ def _openai(model: str) -> BaseChatModel:
 def _ollama(model: str) -> BaseChatModel:
     from langchain_ollama import ChatOllama
 
-    return ChatOllama(model=model, temperature=0)
+    # Ollama's default context window can be too small for several textbook sections
+    # and drops the overflow without an error, so set it explicitly.
+    return ChatOllama(model=model, temperature=0, num_ctx=16384)
 
 
 @dataclass(frozen=True)

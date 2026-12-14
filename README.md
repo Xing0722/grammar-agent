@@ -54,7 +54,9 @@ and retrieved, wrong refusals. For questions the book cannot answer: share corre
 citation validity, latency and tokens. `--baseline` repeats the run without the search agent, to check whether
 the extra model calls are worth their cost.
 
-**Results on the real textbook: not run yet.**
+Retrieval results (BM25, dense and hybrid) are reported in
+[german-grammar-rag](https://github.com/Xing0722/German-grammar-rag). This repository does not report
+answer quality for any model.
 
 ## Limitations
 
