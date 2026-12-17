@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grammar-agent"
+version = "0.2.0"
+description = "LangGraph agent for question answering over a German grammar textbook, with a model-agnostic LLM layer and a model comparison"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Xing Chen" }]
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+embed = ["sentence-transformers>=3.2"]   # BAAI/bge-m3 embeddings (pulls in torch)
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+grammar-agent = "grammar_agent.cli:main"
+grammar-agent-eval = "grammar_agent.evaluate:main"
+grammar-agent-mcp = "grammar_agent.mcp_server:mcp.run"
+
+[tool.setuptools]
+packages = ["grammar_agent", "grammar_agent.retrieval"]
+
+[tool.setuptools.dynamic]
+dependencies = { file = ["requirements.txt"] }
+
+# Tool settings live in ruff.toml and pytest.ini.
