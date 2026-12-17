@@ -1,11 +1,11 @@
-"""Sections -> sub-chunks.   ★ READ AND UNDERSTAND THIS FILE ★
+"""Sections -> sub-chunks.
 
 Evaluation unit  = a section (gold label is a section id such as "6.3").
 Retrieval unit   = a sub-chunk, because embedding models truncate long inputs and
                    one section can be 9,000+ characters.
 Every sub-chunk remembers its section_id, so results are merged back to sections.
 
-Rules (each one is a decision you should be able to explain; see docs/decisions.md):
+Rules:
   * split on LINES, never inside a line, so a table row stays in one piece
     (a line longer than max_chars is hard-split, the only exception);
   * pack lines into a chunk until max_chars is reached;

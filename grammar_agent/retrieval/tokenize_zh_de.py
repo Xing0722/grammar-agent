@@ -1,4 +1,4 @@
-"""Mixed Chinese / German tokenizer for BM25.   ★ READ AND UNDERSTAND THIS FILE ★
+"""Mixed Chinese / German tokenizer for BM25.
 
 The notes mix Chinese explanations with German examples, so one tokenizer has to
 handle both:
@@ -8,8 +8,8 @@ handle both:
 
 Stopwords are OFF by default. In a grammar book, der/die/das/dem/den/des and the
 prepositions mit/nach/bei/seit/von/zu/aus ARE the content people ask about;
-a normal German stopword list would delete exactly those. Experiment E2 measures
-what happens with drop_stopwords=True.
+a normal German stopword list would delete exactly those. `drop_stopwords=True` is
+kept for comparison (german-grammar-rag measures its effect on retrieval).
 
 The lists below are short approximations of common stopword lists, not copies of
 a specific one.

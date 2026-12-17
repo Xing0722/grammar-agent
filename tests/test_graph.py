@@ -2,7 +2,7 @@
 from langchain_core.messages import AIMessage
 
 from grammar_agent import config
-from grammar_agent.graph import build_graph, run
+from grammar_agent.graph import build_graph, collect_sections, run
 from grammar_agent.knowledge import KnowledgeBase
 from grammar_agent.schemas import GrammarAnswer
 
@@ -83,3 +83,13 @@ def test_baseline_skips_the_agent():
     graph = build_graph(llm, KnowledgeBase(DEMO, "hash"), agentic=False)
     record = run(graph, "mit 后面要接什么格?", "scripted:test")
     assert record["queries"] == [] and record["retrieved"]
+
+
+def test_later_search_adds_chunks_to_a_known_section_without_duplicates():
+    first = {"section_id": "1.1", "chunk_ids": ["1.1#0"], "texts": ["a"], "title": "t"}
+    second = {"section_id": "1.1", "chunk_ids": ["1.1#0", "1.1#1"], "texts": ["a", "b"], "title": "t"}
+    from langchain_core.messages import ToolMessage
+    state = {"messages": [ToolMessage("x", tool_call_id="1", artifact=[first]),
+                          ToolMessage("y", tool_call_id="2", artifact=[second])]}
+    (merged,) = collect_sections(state)
+    assert merged["texts"] == ["a", "b"] and first["texts"] == ["a"]   # inputs are not mutated

@@ -61,14 +61,27 @@ def _usage(message) -> dict:
 
 
 def collect_sections(state: State) -> list[dict]:
-    """All sections the run has seen, without duplicates, in the order they were found."""
+    """All sections the run has seen, in the order they were found. A section that several
+    searches return keeps every distinct chunk, so a later search can add text to it."""
     seen: dict[str, dict] = {}
+
+    def add(section: dict) -> None:
+        known = seen.get(section["section_id"])
+        if known is None:
+            seen[section["section_id"]] = {**section, "chunk_ids": list(section["chunk_ids"]),
+                                           "texts": list(section["texts"])}
+            return
+        for chunk_id, text in zip(section["chunk_ids"], section["texts"], strict=True):
+            if chunk_id not in known["chunk_ids"]:
+                known["chunk_ids"].append(chunk_id)
+                known["texts"].append(text)
+
     for m in state.get("messages", []):
         if isinstance(m, ToolMessage):
             for s in m.artifact or []:
-                seen.setdefault(s["section_id"], s)
+                add(s)
     for s in state.get("fallback_sections", []):
-        seen.setdefault(s["section_id"], s)
+        add(s)
     return list(seen.values())
 
 

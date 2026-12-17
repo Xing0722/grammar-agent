@@ -78,3 +78,9 @@ def test_same_graph_runs_on_both_providers(server, spec):
     assert record["input_tokens"] == 30 and record["output_tokens"] == 15
     if spec.startswith("deepseek"):
         assert requests[0][1]["thinking"] == {"type": "disabled"}
+
+
+def test_missing_api_key_is_reported_before_any_request(monkeypatch):
+    monkeypatch.delenv("DEEPSEEK_API_KEY", raising=False)
+    with pytest.raises(RuntimeError, match="DEEPSEEK_API_KEY"):
+        load_llm("deepseek:deepseek-flash")

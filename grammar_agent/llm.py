@@ -5,10 +5,13 @@ that matter to the graph, and both are recorded here:
   * constructor arguments (keys, base URL, thinking mode, temperature)
   * which structured-output method works reliably
 """
+import os
 from collections.abc import Callable
 from dataclasses import dataclass
 
 from langchain_core.language_models import BaseChatModel
+
+from . import config  # noqa: F401  (importing it loads .env)
 
 
 def _deepseek(model: str) -> BaseChatModel:
@@ -74,4 +77,6 @@ def load_llm(spec: str) -> LLM:
     if provider_name not in PROVIDERS or not model:
         raise ValueError(f"model must look like provider:model with provider in {sorted(PROVIDERS)}, got {spec!r}")
     provider = PROVIDERS[provider_name]
+    if provider.key_variable and not os.environ.get(provider.key_variable):
+        raise RuntimeError(f"{spec}: {provider.key_variable} is not set (put it in .env, see .env.example)")
     return LLM(spec, provider.build(model), provider.structured_method)
